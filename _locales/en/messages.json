@@ -1,0 +1,5 @@
+{
+  "extensionName": { "message": "MoneyLens" },
+  "extensionDescription": { "message": "Convert currencies and popular cryptocurrencies by hovering over prices on webpages. Choose a target currency, exchange-rate source, or a custom conversion rate." },
+  "actionTitle": { "message": "MoneyLens — currency converter" }
+}

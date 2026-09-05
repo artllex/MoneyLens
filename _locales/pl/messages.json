@@ -1,0 +1,5 @@
+{
+  "extensionName": { "message": "MoneyLens" },
+  "extensionDescription": { "message": "Przeliczaj waluty i popularne kryptowaluty po najechaniu na ceny na stronach. Wybierz walutę docelową, źródło kursów albo własny przelicznik." },
+  "actionTitle": { "message": "MoneyLens — konwerter walut" }
+}

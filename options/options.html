@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>MoneyLens</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main>
+    <header>
+      <img src="../icons/icon-96.png" alt="">
+      <div>
+        <h1>MoneyLens</h1>
+        <p data-i18n="settingsTitle">Extension settings</p>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2 data-i18n="basic">Basic</h2>
+
+      <label class="check">
+        <input id="enabled" type="checkbox">
+        <span data-i18n="enableMoneyLens">Enable MoneyLens</span>
+      </label>
+
+      <div class="row">
+        <label>
+          <span data-i18n="language">Language</span>
+          <select id="language">
+            <option value="auto" data-i18n="languageAuto">Automatic</option>
+            <option value="en" data-i18n="languageEnglish">English</option>
+            <option value="pl" data-i18n="languagePolish">Polski</option>
+          </select>
+        </label>
+
+        <label>
+          <span data-i18n="targetCurrency">Target currency</span>
+          <input id="target" list="currencies" autocomplete="off">
+          <datalist id="currencies"></datalist>
+        </label>
+      </div>
+
+      <div class="row">
+        <label>
+          <span data-i18n="rateProvider">Rate source</span>
+          <select id="provider">
+            <option value="nbp" data-provider="nbp">NBP</option>
+            <option value="frankfurter" data-provider="frankfurter">Frankfurter</option>
+            <option value="ecb" data-provider="ecb">ECB</option>
+            <option value="coinbase" data-provider="coinbase">Coinbase</option>
+          </select>
+        </label>
+
+        <label>
+          <span data-i18n="decimals">Decimal places</span>
+          <input id="decimals" type="number" min="0" max="8">
+        </label>
+      </div>
+
+      <div class="row">
+        <label>
+          <span data-i18n="tooltip">Tooltip</span>
+          <select id="tooltipMode">
+            <option value="full" data-i18n="tooltipFull">Full</option>
+            <option value="compact" data-i18n="tooltipCompact">Compact</option>
+            <option value="result" data-i18n="tooltipResult">Result only</option>
+          </select>
+        </label>
+      </div>
+
+      <p class="note" data-i18n="cryptoProviderHint">Cryptocurrencies use Coinbase when the selected fiat source does not support them.</p>
+      <p class="note" data-i18n="noHistoricalCurrencies">Only currencies with a currently available exchange rate are shown.</p>
+    </section>
+
+    <section class="card">
+      <h2 data-i18n="customCurrencyTitle">Custom currency / unit</h2>
+
+      <label class="check">
+        <input id="customEnabled" type="checkbox">
+        <span data-i18n="customCurrencyEnable">Enable custom conversion rate</span>
+      </label>
+
+      <div id="customFields">
+        <div class="row three">
+          <label>
+            <span data-i18n="code">Code</span>
+            <input id="customCode" maxlength="8" placeholder="UNIT">
+          </label>
+
+          <label>
+            <span data-i18n="name">Name</span>
+            <input id="customName" maxlength="80" data-i18n-placeholder="customUnitPlaceholder" placeholder="Custom unit">
+          </label>
+
+          <label>
+            <span data-i18n="symbol">Symbol</span>
+            <input id="customSymbol" maxlength="12" placeholder="u.">
+          </label>
+        </div>
+
+        <div class="equation">
+          1
+          <strong id="customCodePreview">UNIT</strong>
+          =
+          <input id="customRate" type="number" min="0.00000001" step="any">
+          <input id="customReference" list="fiatCurrencies" autocomplete="off">
+          <datalist id="fiatCurrencies"></datalist>
+        </div>
+
+        <p class="note" data-i18n="customUnitNote">Example custom unit description.</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 data-i18n="cache">Cache</h2>
+
+      <div class="row">
+        <label>
+          <span data-i18n="fiatHours">Fiat rates — hours</span>
+          <input id="fiatCacheHours" type="number" min="0.1" max="168" step="0.1">
+        </label>
+
+        <label>
+          <span data-i18n="cryptoSeconds">Crypto — seconds</span>
+          <input id="cryptoCacheSeconds" type="number" min="10" max="86400" step="10">
+        </label>
+      </div>
+
+      <button id="refresh" class="secondary" data-i18n="clearRateCache">Clear rate cache</button>
+    </section>
+
+    <section class="card">
+      <h2 data-i18n="excludedSites">Excluded websites</h2>
+
+      <label>
+        <span data-i18n="oneDomainPerLine">One domain per line</span>
+        <textarea id="excludedHosts" rows="7" placeholder="example.com&#10;shop.example.org"></textarea>
+      </label>
+
+      <p class="note" data-i18n="excludedSitesNote">Entering example.com also disables MoneyLens on its subdomains.</p>
+    </section>
+
+    <section class="card">
+      <h2 data-i18n="supportedCrypto">Supported cryptocurrencies</h2>
+      <div id="cryptoList" class="chips"></div>
+      <p class="note" data-i18n="supportedCryptoNote">Tickers also work without a symbol.</p>
+    </section>
+
+    <section class="card">
+      <h2 data-i18n="privacyTitle">Privacy & data</h2>
+      <p class="note privacy" data-i18n="privacyNote">MoneyLens analyzes page text locally.</p>
+    </section>
+
+    <section class="card about-card">
+      <h2 data-i18n="aboutTitle">About MoneyLens</h2>
+
+      <div class="about-grid">
+        <div class="about-item">
+          <span class="about-label" data-i18n="aboutVersion">Version</span>
+          <strong id="versionValue"></strong>
+        </div>
+
+        <div class="about-item">
+          <span class="about-label" data-i18n="aboutAuthor">Author</span>
+          <strong>Arkadiusz Pajda</strong>
+        </div>
+
+        <div class="about-item">
+          <span class="about-label" data-i18n="aboutContact">Contact</span>
+          <a id="developerEmail" href="mailto:arkadiusz.pajda.97@onet.pl">arkadiusz.pajda.97@onet.pl</a>
+        </div>
+
+        <div class="about-item">
+          <span class="about-label" data-i18n="aboutLicense">License</span>
+          <strong>MIT</strong>
+        </div>
+      </div>
+
+      <p class="note about-note" data-i18n="aboutNote">MoneyLens is developed by Arkadiusz Pajda.</p>
+
+      <div class="about-links">
+        <a class="text-link" href="mailto:arkadiusz.pajda.97@onet.pl" data-i18n="reportProblem">Report a problem</a>
+        <a class="text-link" href="../PRIVACY.md" target="_blank" rel="noopener noreferrer" data-i18n="privacyPolicyLink">Privacy policy</a>
+        <a class="text-link" href="../LICENSE" target="_blank" rel="noopener noreferrer" data-i18n="licenseLink">MIT license</a>
+      </div>
+    </section>
+
+    <div class="actions">
+      <button id="save" data-i18n="saveSettings">Save settings</button>
+      <span id="status"></span>
+    </div>
+  </main>
+
+  <script src="../shared/i18n.js"></script>
+  <script src="../shared/crypto.js"></script>
+  <script src="../shared/settings.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

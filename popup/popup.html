@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>MoneyLens</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <header>
+      <div class="brand">
+        <img src="../icons/icon-48.png" alt="">
+        <div>
+          <h1>MoneyLens</h1>
+          <p data-i18n="extensionSubtitle">Hover currency converter</p>
+        </div>
+      </div>
+      <label class="switch" aria-label="MoneyLens">
+        <input id="enabled" type="checkbox">
+        <span></span>
+      </label>
+    </header>
+
+    <section>
+      <label for="language" data-i18n="language">Language</label>
+      <select id="language">
+        <option value="auto" data-i18n="languageAuto">Automatic</option>
+        <option value="en" data-i18n="languageEnglish">English</option>
+        <option value="pl" data-i18n="languagePolish">Polski</option>
+      </select>
+    </section>
+
+    <section>
+      <label for="target" data-i18n="targetCurrency">Target currency</label>
+      <input id="target" list="currencies" autocomplete="off" spellcheck="false">
+      <datalist id="currencies"></datalist>
+      <p class="hint" data-i18n="noHistoricalCurrencies">Only currencies with a currently available exchange rate are shown.</p>
+    </section>
+
+    <section>
+      <label for="provider" data-i18n="rateProvider">Rate source</label>
+      <select id="provider">
+        <option value="nbp" data-provider="nbp">NBP</option>
+        <option value="frankfurter" data-provider="frankfurter">Frankfurter</option>
+        <option value="ecb" data-provider="ecb">ECB</option>
+        <option value="coinbase" data-provider="coinbase">Coinbase</option>
+      </select>
+      <p class="hint" data-i18n="cryptoProviderHint">Cryptocurrencies use Coinbase when the selected fiat source does not support them.</p>
+    </section>
+
+    <div class="grid">
+      <section>
+        <label for="decimals" data-i18n="decimals">Decimal places</label>
+        <input id="decimals" type="number" min="0" max="8">
+      </section>
+
+      <section>
+        <label for="tooltipMode" data-i18n="tooltip">Tooltip</label>
+        <select id="tooltipMode">
+          <option value="full" data-i18n="tooltipFull">Full</option>
+          <option value="compact" data-i18n="tooltipCompact">Compact</option>
+          <option value="result" data-i18n="tooltipResult">Result only</option>
+        </select>
+      </section>
+    </div>
+
+    <div id="customBadge" class="badge" hidden></div>
+    <div id="status" class="status"></div>
+
+    <footer>
+      <button id="refresh" class="secondary" data-i18n="refreshRates">Refresh rates</button>
+      <button id="options" data-i18n="settings">Settings</button>
+    </footer>
+  </main>
+
+  <script src="../shared/i18n.js"></script>
+  <script src="../shared/crypto.js"></script>
+  <script src="../shared/settings.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
