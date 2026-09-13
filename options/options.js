@@ -20,8 +20,6 @@ function localizeUi() {
   for (const option of document.querySelectorAll('[data-provider]')) {
     option.textContent = t(providerKeys[option.dataset.provider]);
   }
-  const version = browser.runtime.getManifest().version;
-  $('versionValue').textContent = version;
 }
 
 async function loadCatalog() {

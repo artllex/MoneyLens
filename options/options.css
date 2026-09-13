@@ -122,54 +122,45 @@ button.secondary {
 }
 #status { font-size: 12px; opacity: .72; }
 @media (max-width: 700px) {
-  .row, .row.three, .about-grid { grid-template-columns: 1fr; }
+  .row, .row.three { grid-template-columns: 1fr; }
   .equation { grid-template-columns: auto auto auto 1fr; }
   #customReference { grid-column: 1 / -1; }
 }
 
 
-.about-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 14px 24px;
+.about-card {
+  padding: 0;
 }
-.about-item {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  min-width: 0;
-}
-.about-label {
-  font-size: 11px;
+.about-card summary {
+  padding: 16px 20px;
+  cursor: pointer;
   font-weight: 650;
-  opacity: .58;
 }
-.about-item strong,
-.about-item a {
-  font-size: 13px;
-  line-height: 1.45;
+.about-card summary:focus-visible {
+  outline: 2px solid LinkText;
+  outline-offset: 3px;
 }
-.about-item a,
-.text-link {
+.about-content {
+  padding: 0 20px 20px;
+}
+.about-card .author {
+  margin: 0 0 12px;
+  text-align: left;
+}
+.about-links a {
   color: LinkText;
   text-decoration: none;
 }
-.about-item a:hover,
-.text-link:hover {
+.about-links a:hover {
   text-decoration: underline;
-}
-.about-note {
-  margin-top: 16px;
 }
 .about-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px 18px;
-  margin-top: 14px;
-  padding-top: 14px;
-  border-top: 1px solid color-mix(in srgb, CanvasText 10%, transparent);
+  gap: 12px 24px;
 }
-.text-link {
+.about-links a {
   font-size: 12px;
   font-weight: 650;
+  text-underline-offset: 3px;
 }

@@ -152,39 +152,19 @@
       <p class="note privacy" data-i18n="privacyNote">MoneyLens analyzes page text locally.</p>
     </section>
 
-    <section class="card about-card">
-      <h2 data-i18n="aboutTitle">About MoneyLens</h2>
-
-      <div class="about-grid">
-        <div class="about-item">
-          <span class="about-label" data-i18n="aboutVersion">Version</span>
-          <strong id="versionValue"></strong>
-        </div>
-
-        <div class="about-item">
-          <span class="about-label" data-i18n="aboutAuthor">Author</span>
-          <strong>Arkadiusz Pajda</strong>
-        </div>
-
-        <div class="about-item">
-          <span class="about-label" data-i18n="aboutContact">Contact</span>
-          <a id="developerEmail" href="mailto:arkadiusz.pajda.97@onet.pl">arkadiusz.pajda.97@onet.pl</a>
-        </div>
-
-        <div class="about-item">
-          <span class="about-label" data-i18n="aboutLicense">License</span>
-          <strong>MIT</strong>
-        </div>
+    <details class="card about-card">
+      <summary data-i18n="aboutTitle">About MoneyLens</summary>
+      <div class="about-content">
+        <p class="author">Arkadiusz Pajda <span>· Artllex · 2026</span></p>
+        <nav class="about-links" aria-label="About MoneyLens">
+          <a href="https://github.com/Artllex" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/arkadiusz-pajda" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="mailto:arkadiusz.pajda.97@onet.pl" data-i18n="reportProblem">Report a problem</a>
+          <a href="../PRIVACY.md" target="_blank" rel="noopener noreferrer" data-i18n="privacyPolicyLink">Privacy policy</a>
+          <a href="../LICENSE" target="_blank" rel="noopener noreferrer" data-i18n="licenseLink">MIT license</a>
+        </nav>
       </div>
-
-      <p class="note about-note" data-i18n="aboutNote">MoneyLens is developed by Arkadiusz Pajda.</p>
-
-      <div class="about-links">
-        <a class="text-link" href="mailto:arkadiusz.pajda.97@onet.pl" data-i18n="reportProblem">Report a problem</a>
-        <a class="text-link" href="../PRIVACY.md" target="_blank" rel="noopener noreferrer" data-i18n="privacyPolicyLink">Privacy policy</a>
-        <a class="text-link" href="../LICENSE" target="_blank" rel="noopener noreferrer" data-i18n="licenseLink">MIT license</a>
-      </div>
-    </section>
+    </details>
 
     <div class="actions">
       <button id="save" data-i18n="saveSettings">Save settings</button>
