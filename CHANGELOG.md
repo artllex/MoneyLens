@@ -1,3 +1,9 @@
+## [1.1.7] - 2026-09-13
+
+### Changed
+- Updated the settings page with a collapsible author section matching DownloadLens.
+- Added links to the author's GitHub and LinkedIn profiles.
+
 ## [1.1.6] - 2026-08-31
 
 ### Fixed

@@ -63,7 +63,7 @@ MoneyLens is not affiliated with these providers.
 
 ## Release package
 
-Version `1.1.6` contains readable, unminified source code with no third-party JavaScript libraries or remote executable code. Mozilla signing and distribution are handled separately through the Firefox Add-ons Developer Hub.
+Version `1.1.7` contains readable, unminified source code with no third-party JavaScript libraries or remote executable code. Mozilla signing and distribution are handled separately through the Firefox Add-ons Developer Hub.
 
 ## License
 
