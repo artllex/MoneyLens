@@ -1,3 +1,4 @@
+// artllex - Arkadiusz Pajda
 'use strict';
 
 (() => {
@@ -44,7 +45,7 @@
       aboutAuthor: 'Author',
       aboutContact: 'Contact',
       aboutLicense: 'License',
-      aboutNote: 'MoneyLens is developed by Arkadiusz Pajda.',
+      aboutNote: 'artllex - Arkadiusz Pajda',
       reportProblem: 'Report a problem',
       privacyPolicyLink: 'Privacy policy',
       licenseLink: 'MIT license',
@@ -119,7 +120,7 @@
       aboutAuthor: 'Autor',
       aboutContact: 'Kontakt',
       aboutLicense: 'Licencja',
-      aboutNote: 'MoneyLens jest rozwijany przez Arkadiusza Pajdę.',
+      aboutNote: 'artllex - Arkadiusz Pajda',
       reportProblem: 'Zgłoś problem',
       privacyPolicyLink: 'Polityka prywatności',
       licenseLink: 'Licencja MIT',
