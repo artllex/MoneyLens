@@ -2,7 +2,7 @@
 
 ## Developer
 
-- Name: artllex - Arkadiusz Pajda
+- Name: artllex – Arkadiusz Pajda
 - Contact email: arkadiusz.pajda.97@onet.pl
 
 ## Suggested listing name

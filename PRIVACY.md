@@ -46,6 +46,6 @@ MoneyLens has no account system, telemetry, analytics, advertising, tracking pix
 
 ## Contact
 
-Developer: artllex - Arkadiusz Pajda
+Developer: artllex – Arkadiusz Pajda
 
 Email: arkadiusz.pajda.97@onet.pl

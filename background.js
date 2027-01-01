@@ -1,4 +1,4 @@
-// artllex - Arkadiusz Pajda
+// artllex – Arkadiusz Pajda
 'use strict';
 
 const DEFAULTS = globalThis.MoneyLensDefaults;

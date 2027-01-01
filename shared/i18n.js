@@ -1,4 +1,4 @@
-// artllex - Arkadiusz Pajda
+// artllex – Arkadiusz Pajda
 'use strict';
 
 (() => {
@@ -45,7 +45,7 @@
       aboutAuthor: 'Author',
       aboutContact: 'Contact',
       aboutLicense: 'License',
-      aboutNote: 'artllex - Arkadiusz Pajda',
+      aboutNote: 'artllex – Arkadiusz Pajda',
       reportProblem: 'Report a problem',
       privacyPolicyLink: 'Privacy policy',
       licenseLink: 'MIT license',
@@ -120,7 +120,7 @@
       aboutAuthor: 'Autor',
       aboutContact: 'Kontakt',
       aboutLicense: 'Licencja',
-      aboutNote: 'artllex - Arkadiusz Pajda',
+      aboutNote: 'artllex – Arkadiusz Pajda',
       reportProblem: 'Zgłoś problem',
       privacyPolicyLink: 'Polityka prywatności',
       licenseLink: 'Licencja MIT',

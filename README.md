@@ -69,6 +69,6 @@ Version `1.1.7` contains readable, unminified source code with no third-party Ja
 
 MoneyLens is available under the [MIT License](LICENSE).
 
-Copyright (c) 2026 artllex - Arkadiusz Pajda
+Copyright (c) 2026 artllex – Arkadiusz Pajda
 
-**artllex - Arkadiusz Pajda** · [GitHub](https://github.com/artllex) · [LinkedIn](https://www.linkedin.com/in/arkadiusz-pajda)
+**artllex – Arkadiusz Pajda** · [GitHub](https://github.com/artllex) · [LinkedIn](https://www.linkedin.com/in/arkadiusz-pajda)
